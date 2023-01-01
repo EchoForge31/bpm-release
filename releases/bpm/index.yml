@@ -1,0 +1,220 @@
+builds:
+  08460b9d-68ac-438a-75b7-a942a91ae9c3:
+    version: 1.1.0
+  08b0ecb6-fad0-49c2-7575-718a26de46fd:
+    version: 1.1.2
+  0b82e8f1-41ec-401f-6fe4-cc819bdfed24:
+    version: 1.4.18
+  0cea28e1-a1d5-43ee-4356-22dca2f8ae74:
+    version: 1.2.1
+  0ea0d201-52ce-4d52-420d-39397b8ffa8e:
+    version: 1.0.4
+  11d755ef-6908-4699-6409-3e54e7668d48:
+    version: 1.1.12
+  146fbd1e-de86-4a71-6eb5-dd6c6c8cc35f:
+    version: 1.2.2
+  153cc1ef-31eb-4f5a-72b0-813d309004d7:
+    version: 1.4.30
+  1ad24014-34ac-437e-48b7-97dd5effcc27:
+    version: 1.2.20
+  1ce94b27-52fa-4c85-486b-f07e5b5a954e:
+    version: 1.2.11
+  1ecd2295-5f47-468e-754e-29c1b63b00dd:
+    version: 1.1.15
+  2104be91-8c8a-4a77-7adf-b47d8abd9e15:
+    version: 0.7.1
+  21e7ffa9-8577-4a5e-6af7-312fb1a76506:
+    version: 1.1.20
+  22308f47-8a64-434e-5d8a-adf18b24a3ae:
+    version: 1.4.0
+  24511a20-4005-487d-7c7b-b69cdffb7842:
+    version: 1.1.7
+  2809c335-b0ff-4036-4f45-f5c8c04b1e65:
+    version: 0.8.0
+  284c36ef-6fe0-4c8e-64f9-dc53780da94f:
+    version: 1.4.28
+  299147b4-5940-4ce1-5220-0ec3eb5e19cf:
+    version: 1.4.10
+  2e304436-04f3-4c08-4b2f-c026ef3fe1e8:
+    version: 1.1.14
+  2fe8e822-78c8-4542-6386-4e4a8071546b:
+    version: 1.4.11
+  2fe92252-3d92-4874-559a-d15f5ec0556c:
+    version: 1.3.1
+  3523a01d-47c0-4b75-7138-dd0345a16c53:
+    version: 0.9.0
+  355036f1-a25d-4307-5b00-2c6af8887834:
+    version: 1.0.0
+  356351fc-c670-4da1-75e4-66b14dff5e67:
+    version: 1.1.10
+  37c89437-c594-4c44-4f55-7b3039f4efe5:
+    version: 1.4.3
+  39687dc7-77dd-4a23-74f4-13eb20ed1052:
+    version: 1.2.21
+  3d435672-98d4-4410-5bad-f56996fef2f0:
+    version: 1.4.24
+  4450dca8-6e25-49a5-55b3-4b70582b63b9:
+    version: 0.10.0
+  51f8100f-8158-461e-74dd-76f873285995:
+    version: 0.13.0
+  524b948f-f7d3-4d91-6869-3b14f638c721:
+    version: 1.3.0
+  526d3ca3-15d8-4676-777c-e032f550a767:
+    version: 1.2.16
+  531a0a92-a1c9-490b-7e95-1ad4a184ba21:
+    version: 1.4.14
+  5a41c92e-4bac-455c-41d3-719927d192f3:
+    version: 1.2.23
+  5bd0c3f5-49b1-461d-5244-9f0892eb89a2:
+    version: 1.1.1
+  5c18fd32-3c1d-4b6a-5586-fc3521a934d7:
+    version: 1.4.20
+  5e9382f4-0224-42cc-7ca5-e9b9cb0dbc9c:
+    version: 1.4.12
+  618d6933-8464-4b52-4238-07bc3a0423c1:
+    version: 1.0.1
+  625ee520-097e-4882-5cf7-b69780d090ac:
+    version: 1.1.23
+  6681eb07-0296-4168-48ee-4c5602e92ecc:
+    version: 1.4.16
+  66d761eb-208c-466a-454d-260795631a0b:
+    version: 1.2.12
+  67b757a7-cce6-46aa-51cd-b6cab9242e7c:
+    version: 1.4.5
+  67c366a3-1430-40ca-4672-5c79e94297d1:
+    version: 0.6.0
+  686c1f95-a22a-420d-7d3e-f36dd7c15887:
+    version: 1.2.4
+  6a740919-20f2-4e70-5210-2a262cad63de:
+    version: 1.1.16
+  6b1ae314-6342-4164-410e-2caa2e352fd3:
+    version: 1.4.32
+  71cc5ea5-617c-4492-613f-6f8c0842d4e0:
+    version: 1.4.17
+  7286ea2f-e862-4253-7403-a0c8ca6b70ad:
+    version: 0.5.0
+  73b62f66-aeb4-4750-4585-7995b5113202:
+    version: 1.3.3
+  7415e90d-9a5f-4648-67d6-ff9c382a8899:
+    version: 1.4.26
+  74b10aa6-aa90-4bfe-4c01-cfe23903b06e:
+    version: 1.3.4
+  7786d87e-415a-4400-73f0-2220e271872a:
+    version: 1.4.19
+  7d295f43-3e3d-4062-7017-51feab203edb:
+    version: 1.4.4
+  7d9a86c7-249c-403b-71b6-7f5cf5b57043:
+    version: 1.4.7
+  7de9e872-e4ce-4b57-4235-dfb5f68ec000:
+    version: 1.4.22
+  7df44999-27a7-43d1-5949-377133a0b2c2:
+    version: 1.4.25
+  81babec3-b16a-4250-76ee-fc740f34cefc:
+    version: 1.1.6
+  84d7ff70-9e42-4eb0-6a69-3dedf227bbb3:
+    version: 1.1.8
+  851a50f2-2a8f-4f4f-7dba-95aacc5f8efa:
+    version: 1.2.14
+  8686927a-9ccd-438d-4216-c637bb4a15f5:
+    version: 0.4.0
+  8beab000-83fc-496c-72b0-606f944ed417:
+    version: 1.4.6
+  8e477031-1a7d-4f1c-762e-cb6a0399bce8:
+    version: 0.7.0
+  916ef20a-8dca-4689-5183-7a8631c171eb:
+    version: 1.4.8
+  95a55f0b-ff17-40e7-6ff9-72c593f08247:
+    version: 0.3.0
+  9706aa8b-3181-45a3-4a92-bf0149590304:
+    version: 1.2.7
+  99e01314-17d8-447a-5839-32271b933e48:
+    version: 1.2.17
+  9ab8e09f-6616-4b6c-6d9d-d9879ed0a349:
+    version: 1.4.13
+  9cb31191-8ef2-445a-5f63-96eb6c644753:
+    version: 1.2.5
+  9d5d8b1c-f0a6-4351-5d83-4d0399b9fd3c:
+    version: 1.2.8
+  a4b0b882-0cd3-4127-7ee8-6c1cc9a4574b:
+    version: 1.4.15
+  a9a16104-f37e-4a2d-76e2-3d0fbde5e412:
+    version: 1.2.19
+  a9f89a81-d7b4-477b-7667-648aee7a0ad0:
+    version: 1.4.33
+  aa7582cc-ee18-4e6f-4a50-bea48d97c363:
+    version: 1.1.9
+  acdad3a8-4ae4-4be4-5cf5-dd1023dfc2ea:
+    version: 1.4.2
+  b9304c6f-48d4-465e-5f1a-b53fb72bebf9:
+    version: 0.12.3
+  b996794b-252c-482f-61c7-87b9bf0d1418:
+    version: 0.12.1
+  ba256315-9e0c-4498-723a-9f1fc81e3f06:
+    version: 1.1.11
+  ba7477e2-f9a7-4978-7e44-86a957aff7a4:
+    version: 1.2.24
+  bae58f37-cbfe-4e47-5f3a-808dc002be8f:
+    version: 1.4.1
+  bb918f66-2b97-4f0a-43e4-2d29e1a0b9c2:
+    version: 1.2.9
+  bd29cf63-c623-497f-4ef7-80e4525d7386:
+    version: 1.4.29
+  be7ae6a6-ee7a-4859-5b1b-17e550a2719a:
+    version: 1.1.13
+  bfebb528-c9cd-42d2-48de-34849bace9d7:
+    version: 0.12.0
+  c205d251-15b2-4a7e-5f47-d18ea42dd5da:
+    version: 1.2.15
+  c2092727-aa83-4726-47ba-b67cf237ea74:
+    version: 1.1.5
+  c7c0c8a6-53cc-4b58-703e-8a1acc3018f8:
+    version: 1.2.22
+  c884cbac-c802-4b44-5f7b-7248f9c2fe00:
+    version: 1.4.23
+  c9d0a033-d89e-4175-6baa-593c499e04ea:
+    version: 0.1.0
+  cb90f41c-f6cc-4bb8-7ab0-ef2f3b83186c:
+    version: 1.1.3
+  ce44c6f6-51f3-4b27-4868-514d4c0855fd:
+    version: 1.2.3
+  d0770846-23aa-45b4-77cc-0ce0e527808e:
+    version: 1.4.9
+  d1d28ca6-6ff5-4407-53f8-4c6894a622d1:
+    version: 1.2.0
+  d32a1bb9-30d9-4a82-4bbb-106a0661de66:
+    version: 1.2.6
+  d3d6a571-bd80-4c01-5d75-a11125d0929a:
+    version: 1.0.3
+  d9e9db48-6495-4dc7-6916-5f7cbc5869de:
+    version: 1.0.2
+  dae543a8-13a9-4ae4-6c10-c9450369fcc0:
+    version: 1.1.18
+  de8c9b2d-e496-4b31-475b-464ea5a8c996:
+    version: 1.2.10
+  df4e0c40-ffcb-4dc8-692c-6063b5d72be8:
+    version: 1.2.13
+  e089512a-3c02-4eed-5d0c-57a0215d14e4:
+    version: 1.1.4
+  e527bb70-e47b-489a-5643-1a8278b85992:
+    version: 0.11.0
+  e52ac8e9-52c9-47ab-6f01-fec7fe111881:
+    version: 1.4.31
+  e78388ec-fe9a-488b-5e31-649126bc2803:
+    version: 1.4.21
+  e9183c5d-d16b-4a1e-41c2-1397f4af308f:
+    version: 1.4.27
+  ebe66458-8f8a-4a63-575a-ebce069873f1:
+    version: 1.1.19
+  efb62908-ea4f-4cfa-701d-c3bb0ed46373:
+    version: 0.12.2
+  eff964f4-da89-4a86-65b5-fa2989183cdc:
+    version: 1.1.17
+  f0a56df1-5cea-45e8-6475-b2606193050f:
+    version: 1.2.18
+  f6e6dfad-1da8-400b-4ca0-7e5a77b479bc:
+    version: 0.2.0
+  f743ac85-e406-4a7a-4a1d-7959057e60c5:
+    version: 1.3.2
+  fad1f480-cc12-4655-6e99-aa24d338e90d:
+    version: 1.1.21
+format-version: "2"

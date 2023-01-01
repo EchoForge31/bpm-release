@@ -1,0 +1,19 @@
+---
+platform: linux
+
+image_resource:
+  type: registry-image
+  source:
+    repository: ghcr.io/cloudfoundry/bosh/docker-cpi
+    username: ((github_read_write_packages.username))
+    password: ((github_read_write_packages.password))
+
+inputs:
+- name: bpm-release
+- name: bosh-stemcell
+
+params:
+  STEMCELL_NAME:
+
+run:
+  path: bpm-release/scripts/test-acceptance

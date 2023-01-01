@@ -1,0 +1,10 @@
+---
+name: test-server
+
+templates:
+  bpm.yml.erb: config/bpm.yml
+
+packages:
+- test-server
+
+properties: {}

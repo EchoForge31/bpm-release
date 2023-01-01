@@ -1,0 +1,15 @@
+---
+name: bpm
+
+dependencies:
+  - golang-1-linux
+  - bpm-runc
+  - tini
+
+files:
+  - version
+  - bpm/go.mod
+  - bpm/go.sum
+  - bpm/vendor/modules.txt
+  - bpm/**/*.go
+  - bpm/**/*.s

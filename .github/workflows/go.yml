@@ -1,0 +1,17 @@
+name: go
+on:
+  push:
+  pull_request:
+jobs:
+  lint:
+    runs-on: [ubuntu-latest]
+    steps:
+    - uses: actions/checkout@v6
+    - uses: actions/setup-go@v6
+      with:
+        go-version-file: src/bpm/go.mod
+    - run: go generate ./...
+      working-directory: src/bpm/
+    - uses: golangci/golangci-lint-action@v9
+      with:
+        working-directory: src/bpm/

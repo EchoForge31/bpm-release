@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+if ! echo $PATH | grep -q 'bpm'; then
+  export PATH=/var/vcap/jobs/bpm/bin:$PATH
+fi

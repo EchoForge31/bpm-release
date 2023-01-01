@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+RELEASE_PATH="$(cd "$(dirname "$0")/.." && pwd)"
+export RELEASE_PATH
+
+pushd "${RELEASE_PATH}/src/bpm" > /dev/null
+  go generate ./...
+popd

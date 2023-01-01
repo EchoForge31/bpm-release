@@ -1,0 +1,20 @@
+gperf/gperf-3.3.tar.gz:
+  size: 1831294
+  object_id: 5bdc28eb-de7b-4f70-4207-09665a906667
+  sha: sha256:fd87e0aba7e43ae054837afd6cd4db03a3f2693deb3619085e6ed9d8d9604ad8
+libseccomp/libseccomp-2.6.0.tar.gz:
+  size: 685655
+  object_id: 59077e0f-1b9c-476f-65a3-cb1edcb4c853
+  sha: sha256:83b6085232d1588c379dc9b9cae47bb37407cf262e6e74993c61ba72d2a784dc
+pkgconf/pkgconf-2.5.1.tar.gz:
+  size: 133113
+  object_id: 3f232c9e-32fe-4ead-5303-a199477ab275
+  sha: sha256:79721badcad1987dead9c3609eb4877ab9b58821c06bdacb824f2c8897c11f2a
+runc/runc-1.2.8.tar.xz:
+  size: 1665124
+  object_id: b2889dde-d4b1-475f-54d8-7213e868d03d
+  sha: sha256:add42d467087ac18e43d18de7061e145d4d2b2aa3608e684c907ffd6c816d007
+tini/tini-0.19.0.tar.gz:
+  size: 32369
+  object_id: 54fb6a60-45d2-4606-469b-b5dfba22af7e
+  sha: sha256:0fd35a7030052acd9f58948d1d900fe1e432ee37103c5561554408bdac6bbf0d

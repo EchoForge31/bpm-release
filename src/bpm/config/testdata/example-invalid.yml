@@ -1,0 +1,9 @@
+---
+processes:
+- name: example
+  args:
+  - --port=2424
+  - --host="localhost"
+  env:
+    FOO: BAR
+    BAZ: BUZZ

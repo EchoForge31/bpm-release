@@ -1,0 +1,11 @@
+---
+name: bpm-runc
+
+dependencies:
+- golang-1-linux
+
+files:
+- runc/runc-*.tar.xz
+- pkgconf/pkgconf-*.tar.gz
+- libseccomp/libseccomp-*.tar.gz
+- gperf/gperf-*.tar.gz
